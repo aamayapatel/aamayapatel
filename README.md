@@ -19,6 +19,3 @@ I'm pursuing a Bachelor of Science in Computer Science with a concentration in C
     * Discussion Pages: Users can post, update, like, or dislike messages in both major-specific and general discussion pages. Posts are visible to all students in the same major and can be maintained if the user switches majors once.
     * Account Management: Users can sign out or delete their accounts, with the latter removing all associated data, including posts.
     * Extra Feature: Deployed using Render for cloud hosting.
-
----
-[![](https://visitcount.itsvg.in/api?id=aamayapatel&icon=0&color=0)](https://visitcount.itsvg.in)
