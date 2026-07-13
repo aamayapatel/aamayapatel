@@ -20,12 +20,5 @@ I'm pursuing a Bachelor of Science in Computer Science with a concentration in C
     * Account Management: Users can sign out or delete their accounts, with the latter removing all associated data, including posts.
     * Extra Feature: Deployed using Render for cloud hosting.
 
-# :dart: Goals and Objectives
-As a Computer Science major with a focus on Cybersecurity, my primary goals are to: <br>
-* Excel in my studies and gain hands-on experience in cybersecurity to build a solid foundation for my career.<br>
-* Develop and contribute to impactful projects that address real-world security challenges and showcase my skills.<br>
-* Secure a rewarding internship or entry-level position at a leading tech company where I can apply my knowledge and grow professionally.<br>
-* Stay at the forefront of technological advancements by continuously learning and adapting to new developments in cybersecurity.<br>
-
 ---
 [![](https://visitcount.itsvg.in/api?id=aamayapatel&icon=0&color=0)](https://visitcount.itsvg.in)
