@@ -14,7 +14,7 @@ text{font-family:M,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-siz
 </style>
 <rect x=".5" y=".5" width="839" height="103" rx="6" fill="#0d1117" stroke="#30363d"/>
 <text x="28" y="34" class="b">$ git push origin main</text>
-<text x="28" y="58" class="m s">Writing objects: 100%, done.</text>
+<text x="28" y="58" class="m s">Writing objects: 100% (4/4), done.</text>
 <rect class="q r3" x="28" y="72" width="11" height="11" rx="2.0" style="animation-delay:0.00s"/>
 <rect class="q r3" x="42" y="72" width="11" height="11" rx="2.0" style="animation-delay:0.05s"/>
 <rect class="q r3" x="56" y="72" width="11" height="11" rx="2.0" style="animation-delay:0.10s"/>
