@@ -1,0 +1,24 @@
+{
+  "username": "aamayapatel",
+  "name": ["AMAY", "PATEL"],
+  "tagline": "Cybersecurity grad student and full-stack developer",
+  "place": "UNC Charlotte",
+  "log": [
+    ["M.S. in Cybersecurity, mostly offensive security and AI security", "now"],
+    ["staged an insider data-theft case in a Windows VM for a forensics class", "fall 2026"],
+    ["built a private e-commerce and CRM platform solo, Next.js and Supabase", "2026"],
+    ["wrote a Dockerized Flask API that checks IPs against threat intel feeds", "jan 2025"],
+    ["init: B.S. in Computer Science, cybersecurity concentration", ""]
+  ],
+  "stack": ["Python", "TypeScript", "JavaScript", "Java", "C++", "React", "Next.js", "Node.js",
+            "Tailwind", "Supabase", "Postgres", "Flask", "Docker", "Kali Linux", "Cloudflare", "Git"],
+  "projects": [
+    {"repo": "flask-threat-intel",
+     "text": "Looks up an IP address on VirusTotal and AbuseIPDB and returns both results as JSON.",
+     "tags": ["Python", "Flask", "Docker"]},
+    {"repo": "aamayapatel",
+     "text": "This README. Each card is an animated SVG drawn by a Python script that runs daily.",
+     "tags": ["Python", "SVG", "Actions"]}
+  ],
+  "links": {"LinkedIn": ""}
+}
