@@ -819,6 +819,8 @@ text{font-family:M,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-siz
 <rect class="g" x="660" y="112.5" width="9.5" height="9.5" rx="1.7" style="animation-delay:8.21s"/>
 <rect class="r0" x="660" y="124" width="9.5" height="9.5" rx="1.7"/>
 <rect class="g" x="660" y="124" width="9.5" height="9.5" rx="1.7" style="animation-delay:8.24s"/>
+<rect class="r0" x="660" y="135.5" width="9.5" height="9.5" rx="1.7"/>
+<rect class="g" x="660" y="135.5" width="9.5" height="9.5" rx="1.7" style="animation-delay:8.27s"/>
 <text x="692" y="62" class="b">153</text>
 <text x="692" y="78" class="m s">contributions</text>
 <text x="692" y="104" class="b">5 days</text>
