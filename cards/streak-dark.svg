@@ -813,6 +813,8 @@ text{font-family:M,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-siz
 <rect class="g" x="660" y="78" width="9.5" height="9.5" rx="1.7" style="animation-delay:8.12s"/>
 <rect class="r0" x="660" y="89.5" width="9.5" height="9.5" rx="1.7"/>
 <rect class="g" x="660" y="89.5" width="9.5" height="9.5" rx="1.7" style="animation-delay:8.15s"/>
+<rect class="r0" x="660" y="101" width="9.5" height="9.5" rx="1.7"/>
+<rect class="g" x="660" y="101" width="9.5" height="9.5" rx="1.7" style="animation-delay:8.18s"/>
 <text x="692" y="62" class="b">153</text>
 <text x="692" y="78" class="m s">contributions</text>
 <text x="692" y="104" class="b">5 days</text>
